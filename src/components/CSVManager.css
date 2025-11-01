@@ -1,0 +1,60 @@
+.csv-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.file-label {
+  cursor: pointer;
+  text-align: center;
+}
+
+.csv-info {
+  margin-top: 10px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.csv-info p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.csv-format {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #333;
+  background: white;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .csv-actions {
+    gap: 12px;
+  }
+
+  .csv-info {
+    padding: 12px;
+  }
+
+  .csv-info p {
+    font-size: 0.85rem;
+  }
+
+  .csv-format {
+    font-size: 0.75rem;
+    padding: 8px;
+    overflow-x: auto;
+  }
+
+  .file-label {
+    font-size: 0.9rem;
+  }
+}
+
